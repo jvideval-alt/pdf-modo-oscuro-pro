@@ -25,10 +25,7 @@ Sigue estos sencillos pasos para cargar la extensión en tu navegador:
     ```
 2.  **Activa el "Modo de desarrollador"** usando el interruptor en la esquina inferior izquierda.
 3.  Haz clic en el botón **"Cargar desempaquetada"** (Load unpacked) que aparecerá en la parte superior.
-4.  En la ventana de selección de archivos, busca y selecciona la siguiente carpeta:
-    ```text
-    C:\Users\Jesse\OneDrive\Desktop\darkMode
-    ```
+4.  En la ventana de selección de archivos, busca y selecciona la carpeta donde descargaste o extrajiste los archivos de este proyecto (la carpeta que contiene el archivo `manifest.json`).
 5.  ¡Listo! La extensión ya estará activa y verás el icono en tu barra de herramientas.
 
 ---
